@@ -1,0 +1,38 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Conda
+.conda/
+
+# Whisper model cache (large, re-downloadable)
+.cache/whisper/
+
+# Temp audio / generated output
+*.mp3
+*.wav
+*.m4a
+*.ogg
+*.flac
+temp_audio/
+generated_notes/
+*.pdf
+
+# OS / editor cruft
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Gradio
+.gradio/
+flagged/
